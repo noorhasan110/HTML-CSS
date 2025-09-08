@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /*font-family: ;*/
+    font-optical-sizing: auto;
+}
+.nav{
+    display: flex;
+    align-items: center;
+}
+.nav-content{
+    display: flex;
+    margin: 10px;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    flex: 100%;
+    word-spacing: 50px;
+}
+.parent{
+    background-color: blueviolet;
+    margin-top: 30px;
+}
+.image{
+    width: 95%;
+    margin-top: 100px;
+    margin-left: 50px;
+    height: 800px;
+}
+/* .portfolio{
+    color: white;
+    background-color: blueviolet;
+    height: 500px;
+    width: 100%;
+    padding-top: 100px;
+    margin-right: 10px;
+    font-size: large;
+}
+.header{
+    justify-content: center;
+}
+.png{
+    margin-top: -700px;
+    margin-left: 700px;
+    height: 400px;
+    width: 400px;
+}
+.image{
+    width: 95%;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    margin-left: 50px;
+} */
